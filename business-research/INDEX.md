@@ -1,19 +1,22 @@
 # Business Research Index
-**Purpose:** Single source of truth for all competitive and business research. Check this file BEFORE starting any new research to avoid redundant work.
-**Rule:** Every research file must be listed here with date, topic, companies covered, and path. Meta Research updates this index on every write.
+**Owner:** Meta Research (maintains on every write)
+**Rule:** Check this index before starting any new research. If the topic or company is listed, read the existing file first — no redundant research.
+**Structure:** `business-research/YYYY-MM-DD/<company-or-topic>.md` + one `synthesis.md` per dated folder.
 
 ## Sessions
 
-### 2026-12-08 — Competitive Meta-Analysis: AI Digital Deliverables for Home Service Trades
-- **Path:** research/2026-12-08-competitive-meta-analysis.md
-- **Companies:** Atlas (buildatlas.ai), Rank Contractors (rankcontractors.com), Profound (tryprofound.com), ServeBuilt (servebuilt.com), Inspire AI (goinspireai.com — data gap)
-- **Framework:** Six sections — Founding DNA, Wedge, Sales Motion, Moat, Lessons, Unasked Questions. FACT/INFERENCE/UNKNOWN tags with source URLs.
-- **Key findings:** Operator-founder credibility is the universal differentiator; wedge pricing below agency cost is universal; no-contracts + founder accessibility is universal; verified receipts (Atlas Netlify logs) are a competitive weapon; human dispatch is Rank's labor moat; three unpublished numbers across all companies: cost per client, tier expansion rate, 90-day churn.
-- **Open items:** Re-crawl Inspire AI; find Rank Contractors founding date and team size; find ServeBuilt founder and team size; get cost-per-client and churn data for all four.
-- **Follow-up:** PowerPoint deck for Miguel/Andrew/Jay team presentation (in progress via Meta Research bot).
+### 2026-12-08 — Competitive Meta-Analysis (AI Digital Deliverables for Home Services)
+- Path: `business-research/2026-12-08-competitive-meta-analysis.md`
+- Companies: Atlas (buildatlas.ai), Rank Contractors (rankcontractors.com), Profound (tryprofound.com), ServeBuilt (servebuilt.com), Inspire AI (goinspireai.com — INSUFFICIENT DATA)
+- Framework: Founding DNA, Wedge, Sales Motion, Moat, Lessons, Unasked Questions. FACT/INFERENCE/UNKNOWN tags with source URLs.
+- Cross-cutting: 5 patterns (operator-founder credibility, agency-cost anchoring, no-contracts founder access, verified receipts, human dispatch moat). 3 unpublished numbers identified (cost per client, tier expansion, 90-day churn).
+- Deck outline: companion section at bottom of the file; full .pptx pending from Meta Research.
+- Implications for AI Trades: 4 upgrades proposed (receipts play, agency-cost headline, hybrid human layer, audit-before-pitch) — delivered verbally to Miguel Dec 8.
 
-## Naming Convention
-- Session folders or files: YYYY-MM-DD-topic-slug.md
-- Company deep-dives: YYYY-MM-DD-company-slug.md inside the session folder when volume warrants splitting
-- Always link the source URL next to every FACT tag
-- Never duplicate a finding across files; reference the canonical file path instead
+## Open Questions (do not re-research until answered)
+1. Actual gross margin per client after AI tool costs + human labor (all four companies)
+2. % of clients starting on cheapest tier and expanding
+3. 90-day churn rate and cited reasons
+4. Sales conversations per closed client
+5. Data ownership on cancellation (ServeBuilt says client owns code; Atlas/Rank unknown)
+6. Inspire AI (goinspireai.com) — re-crawl or manual review needed
