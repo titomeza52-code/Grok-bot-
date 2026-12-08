@@ -1,31 +1,19 @@
 # Business Research Index
-**Last updated:** 2026-12-08
-**Rule:** Check this index before starting any new research. If a topic or company is listed, read the existing file first — do not re-research.
-
-## Structure
-- `business-research/YYYY-MM-DD/` — one dated folder per research session
-- Inside each session: one file per company + one synthesis file
-- Every claim tagged FACT (source URL), INFERENCE, or UNKNOWN
+**Purpose:** Single source of truth for all competitive and business research. Check this file BEFORE starting any new research to avoid redundant work.
+**Rule:** Every research file must be listed here with date, topic, companies covered, and path. Meta Research updates this index on every write.
 
 ## Sessions
 
 ### 2026-12-08 — Competitive Meta-Analysis: AI Digital Deliverables for Home Service Trades
-- **File:** `business-research/2026-12-08-competitive-meta-analysis.md`
-- **Companies covered:** Atlas (buildatlas.ai), Rank Contractors (rankcontractors.com), Profound (tryprofound.com), ServeBuilt (servebuilt.com), Inspire AI (goinspireai.com — insufficient data, flagged for re-crawl)
-- **Framework:** Six sections — Founding DNA, Wedge, Sales Motion, Moat, Lessons, Unasked Questions
-- **Key findings:** Operator-founder credibility is the universal differentiator; wedge pricing below agency cost is universal; no-contracts + founder accessibility is universal; verified receipts (Atlas) are a competitive weapon; human dispatch (Rank) is the labor moat; three numbers nobody publishes: cost per client, tier expansion rate, 90-day churn
-- **Open items:** Re-crawl Inspire AI; find cost-per-client, expansion, and churn data for all four
-- **Companion:** Deck outline in same file (section 6)
-- **PPTX:** Pending — Meta Research building
+- **Path:** research/2026-12-08-competitive-meta-analysis.md
+- **Companies:** Atlas (buildatlas.ai), Rank Contractors (rankcontractors.com), Profound (tryprofound.com), ServeBuilt (servebuilt.com), Inspire AI (goinspireai.com — data gap)
+- **Framework:** Six sections — Founding DNA, Wedge, Sales Motion, Moat, Lessons, Unasked Questions. FACT/INFERENCE/UNKNOWN tags with source URLs.
+- **Key findings:** Operator-founder credibility is the universal differentiator; wedge pricing below agency cost is universal; no-contracts + founder accessibility is universal; verified receipts (Atlas Netlify logs) are a competitive weapon; human dispatch is Rank's labor moat; three unpublished numbers across all companies: cost per client, tier expansion rate, 90-day churn.
+- **Open items:** Re-crawl Inspire AI; find Rank Contractors founding date and team size; find ServeBuilt founder and team size; get cost-per-client and churn data for all four.
+- **Follow-up:** PowerPoint deck for Miguel/Andrew/Jay team presentation (in progress via Meta Research bot).
 
-## Companies Master List
-| Company | First covered | File | Status |
-|---|---|---|---|
-| Atlas | 2026-12-08 | 2026-12-08-competitive-meta-analysis.md | Researched, receipts methodology extracted |
-| Rank Contractors | 2026-12-08 | 2026-12-08-competitive-meta-analysis.md | Researched, pricing + founder-call model extracted |
-| Profound | 2026-12-08 | 2026-12-08-competitive-meta-analysis.md | Researched, aspirational benchmark (enterprise, not trades) |
-| ServeBuilt | 2026-12-08 | 2026-12-08-competitive-meta-analysis.md | Researched, cleanest copy target |
-| Inspire AI | 2026-12-08 | 2026-12-08-competitive-meta-analysis.md | INSUFFICIENT DATA — re-crawl needed |
-
-## Improvement Log
-- 2026-12-08: Folder renamed from `research/` to `business-research/` per Miguel. Index created. Meta Research instructed to maintain this index on every write.
+## Naming Convention
+- Session folders or files: YYYY-MM-DD-topic-slug.md
+- Company deep-dives: YYYY-MM-DD-company-slug.md inside the session folder when volume warrants splitting
+- Always link the source URL next to every FACT tag
+- Never duplicate a finding across files; reference the canonical file path instead
